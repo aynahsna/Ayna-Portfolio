@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: #ffd6e8;
+}
+
+header h1 {
+  font-family: 'Great Vibes', cursive; /* replace with Sloop Script if you own it */
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+}
+
+nav a {
+  margin: 0 1rem;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.sloop {
+  font-family: 'Great Vibes', cursive; /* heading font */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.carousel {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+.slide {
+  flex: 0 0 100%;
+  text-align: center;
+  padding: 1rem;
+  background: #fff0f5;
+  border-radius: 10px;
+}
+
+.carousel-btn {
+  margin: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #ffb6c1;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sample-img {
+  max-width: 300px;
+  margin-top: 1rem;
+  border-radius: 10px;
+}
